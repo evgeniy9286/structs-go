@@ -1,0 +1,6 @@
+tmp/
+main
+*.exe
+*.log
+.gomod
+.air.toml
